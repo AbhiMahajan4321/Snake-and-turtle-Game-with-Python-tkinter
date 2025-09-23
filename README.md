@@ -27,5 +27,6 @@ This project is a GUI-based Snake Game developed using Python’s Tkinter librar
 
 # Screenshots:
 
-<img width="715" height="430" alt="Screenshot 2025-09-23 191216" src="https://github.com/user-attachments/assets/dcb3777f-040e-4003-b7f0-2a96fb83fba0" />
-<img width="718" height="443" alt="Screenshot 2025-09-23 191235" src="https://github.com/user-attachments/assets/1860432b-0045-4488-ae7f-17b1f4ca6533" />
+<img width="715" height="470" alt="Screenshot 2025-09-23 191216" src="https://github.com/user-attachments/assets/dcb3777f-040e-4003-b7f0-2a96fb83fba0" />
+
+<img width="718" height="493" alt="Screenshot 2025-09-23 191235" src="https://github.com/user-attachments/assets/1860432b-0045-4488-ae7f-17b1f4ca6533" />
